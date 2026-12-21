@@ -31,7 +31,9 @@ body:
   - type: textarea
     id: constraints
     label: Constraints
-    description: e.g. stable public API, no new deps, no network in tests.
+    description: >-
+      e.g. stable public API, no new deps, no network in tests.
+      New/changed modules must keep overall coverage at or above the project's threshold (coveralls.json / mix.exs test_coverage). Add tests for every new module. Report coverage before and after in the PR body.
     validations:
       required: false
   - type: textarea
